@@ -1,0 +1,10 @@
+{
+  "name": "Remix Plant Care AI – Your Intelligent Plant Companion",
+  "description": "An intelligent botanical companion to scan plants with your camera, detect leaf issues, track watering schedules, and monitor plant health.",
+  "requestFramePermissions": [
+    "camera"
+  ],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
